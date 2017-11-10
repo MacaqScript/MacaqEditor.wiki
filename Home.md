@@ -4,6 +4,6 @@ Welcome to the MacaqEditor wiki!
 
 [Getting Started](https://github.com/MacaqScript/MacaqEditor/wiki/Getting-Started)
 
-Using the Editor
+[Using the Editor](https://github.com/MacaqScript/MacaqEditor/wiki/Using-the-Editor)
 
-Developing Scripts
+[Developing Scripts](https://github.com/MacaqScript/MacaqEditor/wiki/Using-the-Editor)
