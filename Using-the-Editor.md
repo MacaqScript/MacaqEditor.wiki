@@ -4,3 +4,13 @@ Right click in the "Scripts" folder and select "New", "Other...", "Other / Macaq
 
 The "Macaq" window should now open in the main view.
 
+The first component you should add (if it isn't there already) is a Start component. A script should have only one Start component. Right click in the window and click on the Start component to add it.
+
+You can move it around by pressing and holding on the top bar while dragging the mouse. This does not affect the script in any way, but may be good for organizing the components.
+
+You can add more components by right clicking and selecting them from the menu that appears.
+
+You connect components by clicking on the name of a connection. A line will appear and follow the mouse pointer. Click again on the other connection you would like to connect. A new line will appear, connecting the two connections.
+
+The name of the connections try to be self-explanatory. The ones on the left of the component are "in" connections, while those on the right are "out" connections. In general, they are mirrored, so that when "trigger" is called, the component will do something and then call "onTrigger".
+
