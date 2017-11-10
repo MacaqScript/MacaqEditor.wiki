@@ -14,3 +14,4 @@ You connect components by clicking on the name of a connection. A line will appe
 
 The name of the connections try to be self-explanatory. The ones on the left of the component are "in" connections, while those on the right are "out" connections. In general, they are mirrored, so that when "trigger" is called, the component will do something and then call "onTrigger".
 
+In many cases, the properties of a component have to edited for it to do something useful. To edit properties, click the component anywhere but the top bar, and the connections. This will select the component and the properties should be visible in the Properties window. (If the Properties window is missing, go to the top menu, click on Window, IDE Tools and select Properties).
