@@ -6,6 +6,6 @@ Welcome to the MacaqEditor wiki!
 
 [Using the Editor](https://github.com/MacaqScript/MacaqEditor/wiki/Using-the-Editor)
 
-[How it works](https://github.com/MacaqScript/MacaqEditor/wiki/Using-the-Editor)
+[How it works](https://github.com/MacaqScript/MacaqEditor/wiki/How-it-works)
 
 Developing Scripts
