@@ -1,6 +1,6 @@
 Welcome to the MacaqEditor wiki!
 
-[What it is](What it is)
+[What it is](https://github.com/MacaqScript/MacaqEditor/wiki/What-it-is)
 
 Getting Started
 
