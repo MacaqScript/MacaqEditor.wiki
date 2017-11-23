@@ -8,8 +8,13 @@ Enter: http://macaqscript.org/builds/unstable/updates.xml
 
 Note: The plugins are unsigned for now.
 
-Search for "Macaq" and install the plugins (there should be 5 of them).
+Search for "Macaq" and install the plugins (there should be 6 of them).
 
 Create a new jMonkeyEngine project.
 
 Create a folder called "Scripts" in the Asset folder.
+
+When using macaq separately in a project (in runtime), you will need the components. A jar can be found here:
+http://macaqscript.org/builds/unstable/com-jme3-macaq.jar
+
+
