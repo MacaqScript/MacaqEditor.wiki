@@ -8,4 +8,6 @@ Welcome to the MacaqEditor wiki!
 
 [How it works](https://github.com/MacaqScript/MacaqEditor/wiki/How-it-works)
 
+[Tutorial: Patrol behavior](http://macaqscript.org/tutorial-creating-a-patrol-behavior-with-the-notify-component/)
+
 Developing Scripts
