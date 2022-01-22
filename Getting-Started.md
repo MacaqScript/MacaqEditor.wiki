@@ -4,7 +4,7 @@ Download the jMonkeyEngine SDK: https://github.com/jMonkeyEngine/sdk/releases
 
 Inside the SDK, open Tools / Plugins. Go to Settings and select Add
 
-Enter: http://macaqscript.org/builds/unstable/updates.xml
+Enter: http://mindemia.com/macaq/builds/unstable/updates.xml
 
 Note: The plugins are unsigned for now.
 
